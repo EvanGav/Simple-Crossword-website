@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jeu de mots croisés</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="top">
+    <h1 id="titre">Mots croisés : Irma</h1> 
+
+    <div id="timer">Prochaine lettre dans : 2:30</div>
+  </div>
+  <main>
+    <div class="jeu" id="jeu">
+      <div id="crossword-grid"></div> 
+    </div>
+
+    <div class="reponse-champ">
+      <div class="questions-header">Questions :</div>
+      <div class="questions-list" id="questionsList"></div>
+      <input type="text" id="reponseInput" placeholder="Tape ta réponse ici" />
+    </div>
+  </main>
+
+  <div id="victory-screen" class="victory-overlay hidden">
+    <div class="victory-content">
+      <h2>Bravo ! </h2>
+      <p>Vous avez trouvé tous les mots !</p>
+      <button id="replay-btn">Rejouer</button>
+    </div>
+  </div>
+
+  <script src="Js/LabelQuestion.js"></script>
+  <script src="Js/questionsManager.js"></script>
+  <script src="Js/inputHandler.js"></script>
+  <script src="Js/grid.js"></script>
+  <script src="Js/timer.js"></script>
+  <script src="Js/main.js"></script>
+</body>
+
+</html>

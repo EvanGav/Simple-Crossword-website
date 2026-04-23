@@ -1,0 +1,12 @@
+[
+  {"wordToFind": "SIGMUND", "question": "Prénom de l'auteur du texte", "found": false},
+  {"wordToFind": "REVE", "question": "Formation de l'inconscient qui réalise les souhaits", "found": false},
+  {"wordToFind": "CATHARSIS", "question": "Méthode utilisant l'hypnose visant à remémorer le souvenir traumatique", "found": false},
+  {"wordToFind": "COCAINE", "question": "Drogue indirectement dans le rêve via les escarres nasales ", "found": false},
+  {"wordToFind": "IRMA", "question": "La jeune femme qui à inspiré le rêve", "found": false},
+  {"wordToFind": "CONDENSATION", "question": "Mécanisme du travail du rêve par lequel plusieurs personnes ou idées se fondent en une seule image ", "found": false},
+  {"wordToFind": "INCONSCIENT", "question": "Apparait dans la première topique, le rêve est la voie royale vers celui-ci", "found": false},
+  {"wordToFind": "OTTO", "question": "Ami qui, dans le rêve est fautif des symptômes d'Irma", "found": false},
+  {"wordToFind": "ASSOCIATION", "question": "Méthode qui consiste à exprimer les pensées à partir d'un élément de façon spontanée", "found": false},
+  {"wordToFind": "TRIMETHYLAMINE", "question": "Composant de l'injection causant l'infection, il rappelle à Freud le sujet de la sexualité", "found": false}
+]
